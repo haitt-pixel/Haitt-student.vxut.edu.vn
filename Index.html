@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chăn Ga Gối Đệm T&N - Nâng Tầm Giấc Ngủ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <span class="logo-text">T&N</span>
+                <span class="tagline">CHĂN GA GỐI ĐỆM</span>
+            </div>
+            <nav>
+                <a href="#products">Sản phẩm</a>
+                <a href="#order-form" class="btn-small">Nhận ưu đãi</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>TẠM BIỆT ĐAU LƯNG – TẬN HƯỞNG 8 GIỜ NGỦ SÂU</h1>
+                <p>Công nghệ lò xo túi độc lập giúp nâng đỡ 7 vùng cơ thể. Tặng bộ ga gối lụa trị giá 1.5tr.</p>
+                <a href="#products" class="btn-main">XEM CHI TIẾT SẢN PHẨM</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1505693419148-ad3097f98751?auto=format&fit=crop&q=80&w=800" alt="Đệm T&N">
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="container" style="padding: 60px 0;">
+        <h2 style="text-align: center; margin-bottom: 40px;">SẢN PHẨM NỔI BẬT</h2>
+        <div class="product-grid">
+            <div class="product-card" data-id="1">
+                <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=400" alt="Đệm Foam">
+                <h3>Đệm Foam Nhật Bản</h3>
+                <p>Giá từ: 4.500.000đ</p>
+                <button class="btn-view">Xem chi tiết</button>
+            </div>
+            <div class="product-card" data-id="2">
+                <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&q=80&w=400" alt="Chăn ga lụa">
+                <h3>Bộ Chăn Ga Lụa Tencel</h3>
+                <p>Giá từ: 1.200.000đ</p>
+                <button class="btn-view">Xem chi tiết</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImg" src="" alt="Sản phẩm">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle">Tên sản phẩm</h2>
+                    <p id="modalPrice" class="price"></p>
+<p id="modalDesc">Mô tả chi tiết sản phẩm...</p>
+                    <ul id="modalSpecs">
+                        <li>Chất liệu cao cấp kháng khuẩn</li>
+                        <li>Bảo hành chính hãng 10 năm</li>
+                        <li>Đổi trả miễn phí trong 30 ngày</li>
+                    </ul>
+                    <a href="#order-form" class="btn-main close-modal-action">ĐẶT HÀNG NGAY</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="order-form" class="order-section">
+        <div class="container">
+            <h2>ĐĂNG KÝ NHẬN TƯ VẤN</h2>
+            <form id="contact-form">
+                <input type="text" id="name" placeholder="Họ và tên" required>
+                <input type="tel" id="phone" placeholder="Số điện thoại" required>
+                <button type="submit" class="btn-submit">GỬI YÊU CẦU</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
